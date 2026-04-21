@@ -1,0 +1,31 @@
+{
+  "name": "review-planner",
+  "version": "1.0.0",
+  "description": "智能复习计划定制网站 - 阿里云 OpenClaw 挑战赛参赛作品",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init-db": "node src/utils/init-db.js"
+  },
+  "keywords": [
+    "review",
+    "study-plan",
+    "openclaw",
+    "aliyun"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.7",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
